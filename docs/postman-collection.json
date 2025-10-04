@@ -1,0 +1,156 @@
+{
+	"info": {
+		"_postman_id": "83136ce3-333e-42a0-9bd1-aeacd6d3137d",
+		"name": "Biblioteca API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48985937",
+		"_collection_link": "https://oswaldopekisj2004-745988.postman.co/workspace/Oswaldo-Jair-Mart%C3%ADnez's-Workspa~44d83101-669e-49ce-84b5-88e1c2ec2e60/collection/48985937-83136ce3-333e-42a0-9bd1-aeacd6d3137d?action=share&source=collection_link&creator=48985937"
+	},
+	"item": [
+		{
+			"name": "01 - CREAR Libro - Cien años de soledad",
+			"request": {
+				"method": "POST",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "02 - OBTENER Todos los Libros",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "03 - OBTENER Libro por ID",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "04 - ACTUALIZAR Libro",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/api/libros/68df6f3a31fc086d91e61839",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"libros",
+						"68df6f3a31fc086d91e61839"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "05 - ELIMINAR Libro",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/api/libros/68df6f3a31fc086d91e61839",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"libros",
+						"68df6f3a31fc086d91e61839"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "01b - CREAR Libro - 1984",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/api/libros",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"libros"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "01c - CREAR Libro - El Principito",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/libros",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"libros"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "libro_id",
+			"value": ""
+		}
+	]
+}
